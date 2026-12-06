@@ -1,0 +1,6 @@
+/seller-tools-index/
+/seller-tools-index/canva.html
+/seller-tools-index/printful.html
+/seller-tools-index/printify.html
+/seller-tools-index/gumroad.html
+/seller-tools-index/etsy.html
