@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://anaamhamidos-lab.github.io/seller-tools-index/sitemap.xml
