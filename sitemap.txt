@@ -5,3 +5,5 @@
 /seller-tools-index/gumroad.html
 /seller-tools-index/etsy.html
 /seller-tools-index/payhip.html
+/seller-tools-index/sellfy.html
+/seller-tools-index/lemon-squeezy.html
