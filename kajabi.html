@@ -1,0 +1,84 @@
+<!doctype html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Kajabi: facts for sellers | Seller Tools Index</title><meta name='description' content='All-in-one platform for selling courses, coaching, memberships and digital products.'><style>
+:root{
+  --bg:#f6f7f9; --surface:#ffffff; --text:#16181d; --muted:#5b6170;
+  --border:#e5e7ec; --accent:#2563eb; --accent-soft:#eaf1fe; --chip:#f0f2f6;
+  --shadow:0 1px 2px rgba(16,24,40,.06),0 4px 16px rgba(16,24,40,.06);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0f1115; --surface:#171a21; --text:#e8eaf0; --muted:#9aa1b0;
+    --border:#262b36; --accent:#6ea8fe; --accent-soft:#1b2a4a; --chip:#222836;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 4px 16px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);
+  font-family:ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+  line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header.site{position:sticky;top:0;z-index:10;background:var(--surface);
+  border-bottom:1px solid var(--border)}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.05rem;color:var(--text)}
+.brand:hover{text-decoration:none}
+.brand .logo{width:28px;height:28px;border-radius:8px;background:var(--accent);color:#fff;
+  display:flex;align-items:center;justify-content:center;font-size:.8rem;font-weight:800}
+header.site nav a{color:var(--muted);font-size:.92rem;margin-left:18px}
+header.site nav a:hover{color:var(--text)}
+.hero{padding:56px 0 28px;text-align:center}
+.hero h1{font-size:2.2rem;line-height:1.2;margin:0 0 12px;letter-spacing:-.02em}
+.hero p{color:var(--muted);max-width:620px;margin:0 auto 28px;font-size:1.05rem}
+.search{position:relative;max-width:560px;margin:0 auto}
+.search svg{position:absolute;left:16px;top:50%;transform:translateY(-50%);
+  width:18px;height:18px;stroke:var(--muted)}
+.search input{width:100%;padding:14px 18px 14px 46px;font-size:1rem;color:var(--text);
+  background:var(--surface);border:1px solid var(--border);border-radius:12px;outline:none;
+  box-shadow:var(--shadow)}
+.search input:focus{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:26px 0 8px}
+.chip{border:1px solid var(--border);background:var(--chip);color:var(--muted);
+  border-radius:999px;padding:6px 16px;font-size:.88rem;cursor:pointer;font-family:inherit}
+.chip:hover{color:var(--text)}
+.chip.active{background:var(--accent);border-color:var(--accent);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));
+  gap:18px;padding:26px 0 48px}
+.card{display:block;background:var(--surface);border:1px solid var(--border);
+  border-radius:14px;padding:22px;box-shadow:var(--shadow);color:var(--text);
+  transition:transform .12s ease,border-color .12s ease}
+.card:hover{transform:translateY(-2px);border-color:var(--accent);text-decoration:none}
+.card .top{display:flex;align-items:center;gap:14px;margin-bottom:12px}
+.avatar{width:44px;height:44px;border-radius:12px;color:#fff;font-weight:700;
+  display:flex;align-items:center;justify-content:center;font-size:1rem;flex:none}
+.card h2{font-size:1.12rem;margin:0}
+.card .cat{font-size:.78rem;color:var(--muted)}
+.badge{margin-left:auto;font-size:.72rem;font-weight:600;color:var(--accent);
+  background:var(--accent-soft);border-radius:999px;padding:4px 10px;white-space:nowrap}
+.card p{margin:0;color:var(--muted);font-size:.94rem}
+.card .more{display:inline-block;margin-top:14px;font-size:.88rem;font-weight:600;color:var(--accent)}
+.empty{text-align:center;color:var(--muted);padding:40px 0;display:none}
+.count{color:var(--muted);font-size:.85rem;text-align:center;margin-top:18px}
+footer{border-top:1px solid var(--border);padding:28px 0 40px;color:var(--muted);
+  font-size:.85rem;text-align:center}
+main.tool{padding:40px 0 48px;max-width:760px}
+.crumb{font-size:.85rem;color:var(--muted);margin-bottom:20px;display:inline-block}
+.tool-head{display:flex;align-items:center;gap:16px;margin-bottom:8px}
+.tool-head .avatar{width:56px;height:56px;border-radius:14px;font-size:1.3rem}
+.tool-head h1{margin:0;font-size:1.8rem;letter-spacing:-.01em}
+.tool-head .badge{margin-left:auto;font-size:.8rem}
+.lede{color:var(--muted);font-size:1.05rem;margin:10px 0 30px}
+section.panel{background:var(--surface);border:1px solid var(--border);
+  border-radius:14px;padding:24px;margin-bottom:18px;box-shadow:var(--shadow)}
+section.panel h2{margin:0 0 12px;font-size:1.05rem}
+section.panel ul{margin:0;padding-left:20px}
+section.panel li{margin-bottom:8px}
+section.panel p{margin:0}
+section.panel a{word-break:break-all}
+@media (max-width:600px){
+  .hero{padding:36px 0 20px}
+  .hero h1{font-size:1.6rem}
+  .grid{grid-template-columns:1fr}
+  .tool-head h1{font-size:1.4rem}
+}
+</style></head><body><header class='site'><div class='wrap'><a class='brand' href='/seller-tools-index/'><span class='logo'>ST</span>Seller Tools Index</a><nav><a href='/seller-tools-index/'>All tools</a></nav></div></header><div class='wrap'><main class='tool'><a class='crumb' href='/seller-tools-index/'>&larr; All tools</a><div class='tool-head'><span class='avatar' style='background:#5b2d90'>K</span><div><h1>Kajabi</h1><span class='cat'>Selling platform</span></div><span class='badge'>14-day free trial</span></div><p class='lede'>All-in-one platform for selling courses, coaching, memberships and digital products.</p><section class='panel'><h2>Verified facts</h2><ul><li>The pricing page lists three plans at $179, $249 and $499 a month, each with a 14-day free trial and a 30-day money-back guarantee.</li><li>The page says Kajabi takes a 0% revenue share, so it charges a subscription rather than a cut of each sale.</li><li>Annual billing is advertised as saving 20%, and the plans include 2,500 contacts on the lowest and 25,000 on the middle one, with unlimited email sends.</li></ul></section><section class='panel'><h2>Best for</h2><p>Creators selling courses, coaching or memberships who want the website, email and checkout in one subscription.</p></section><section class='panel'><h2>Watch out</h2><p>The lowest plan is $179 a month, which is a lot for a first product. Check the annual price and the contact limits before committing.</p></section><section class='panel'><h2>Sources</h2><ul><li><a href='https://kajabi.com/pricing' rel='nofollow noopener'>https://kajabi.com/pricing</a></li></ul></section></main></div><footer><div class='wrap'>Facts come from each tool's own pages, linked on every entry, and can change. Check the source before you decide. No paid listings. No affiliate links yet.</div></footer></body></html>
